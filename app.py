@@ -57,7 +57,7 @@ if GEMINI_API_KEY and (agent_info['category'] in ["LLMs", "Chat", "Tasks", "Voic
     if st.button("Run with Gemini API"):
         import google.generativeai as genai
         genai.configure(api_key=GEMINI_API_KEY)
-        model = genai.GenerativeModel('gemini-pro')
+        model = genai.GenerativeModel('gemini-2.5-flash')
         if prompt:
             response = model.generate_content(prompt)
             st.markdown(f"**Response:** {response.text}")
